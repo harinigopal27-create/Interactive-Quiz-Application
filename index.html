@@ -1,0 +1,61 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuizMaster | Interactive Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h2>Quiz<span>Master.</span></h2>
+        <p>Test your knowledge and challenge yourself!</p>
+    </header>
+
+    <main class="container">
+        <section id="startScreen" class="quiz-card">
+            <div class="icon">🧠</div>
+            <h1>Welcome to QuizMaster!</h1>
+            <p>Answer 10 questions and see how much you know.</p>
+            <div class="info">
+                <span>📝 10 Questions</span>
+                <span>⏱️ No Time Limit</span>
+                <span>🏆 Score Tracking</span>
+            </div>
+            <button id="startBtn">Start Quiz</button>
+        </section>
+
+        <section id="quizScreen" class="quiz-card hidden">
+            <div class="quiz-top">
+                <span id="questionNumber">Question 1 of 10</span>
+                <span id="scoreDisplay">Score: 0</span>
+            </div>
+
+            <div class="progress-track">
+                <div id="progressBar"></div>
+            </div>
+
+            <h2 id="question">Question appears here</h2>
+            <div id="options" class="options"></div>
+
+            <p id="feedback" aria-live="polite"></p>
+            <button id="nextBtn" disabled>Next Question →</button>
+        </section>
+
+        <section id="resultScreen" class="quiz-card hidden">
+            <div class="icon">🏆</div>
+            <h1>Quiz Completed!</h1>
+            <p class="result-message" id="resultMessage"></p>
+            <div class="result-circle">
+                <span id="finalScore">0/10</span>
+                <small>Your Score</small>
+            </div>
+            <p id="percentage"></p>
+            <button id="restartBtn">Try Again</button>
+        </section>
+    </main>
+
+    <footer>© 2026 QuizMaster | Learn Something New Every Day</footer>
+    <script src="script.js"></script>
+</body>
+</html>
